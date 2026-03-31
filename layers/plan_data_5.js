@@ -1,0 +1,1 @@
+var json_plan_data_5 = {"type":"FeatureCollection","name":"plan_data_5","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"2","Name":"Lands commission","district":"Cantoments","region":"Greater Accra","reference":"564"},"geometry":{"type":"Point","coordinates":[-0.182835972421783,5.591703732613307]}}]}
